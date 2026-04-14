@@ -1,0 +1,344 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #111;
+  color: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #030004;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #f4f4f4;
+}
+
+.logo img {
+  height: 60px; 
+  width: auto;
+  display: block;
+  border-radius: 100%;
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #e73a34;
+  font-family: monospace;
+}
+
+header h1 {
+  flex: 1 1 100%;
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 1.5rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 1rem;
+  justify-content: center;
+  padding: 0.5rem 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f4f4f4;
+  padding: 0.5rem;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #e73a34;
+}
+
+main.contenido {
+  flex: 1;
+  padding: 2rem;
+}
+
+section {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+footer {
+  background-color: #1a1a1a;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem;
+  border-top: 2px solid #f4f4f4;
+}
+
+footer a {
+  color: #e73a34;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.desc {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #828282;
+}
+
+.destacado {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.destacado img,
+.destacado video {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #e73a34;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #6c1b15;
+}
+
+/* ========== ESTILOS PARA LA PÁGINA DE RANKING ========== */
+.ranking-page .ranking-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.ranking-page .ranking-header h2 {
+  color: #e73a34;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.ranking-page .ranking-header p {
+  color: #aaa;
+}
+
+.player-lore-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.player-box, .lyrics-box {
+  background: #1a1a1a;
+  border: 1px solid #e73a34;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.player-box h3, .lyrics-box h3 {
+  background: #030004;
+  padding: 0.8rem;
+  color: #e73a34;
+  border-bottom: 1px solid #e73a34;
+  margin: 0;
+}
+
+.player-box iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+.lyrics-content {
+  height: 300px;
+  overflow-y: auto;
+  padding: 1rem;
+  color: #ccc;
+  text-align: left;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.ranking-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.songs-panel, .rank-panel {
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.songs-panel h3, .rank-panel h3 {
+  color: #e73a34;
+  margin-bottom: 1rem;
+  border-left: 4px solid #e73a34;
+  padding-left: 10px;
+  text-align: left;
+}
+
+.songs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.song-card {
+  background: #1a1a1a;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+  border-left: 3px solid #e73a34;
+}
+
+.song-card:hover {
+  background: #2a1a1a;
+  transform: translateX(4px);
+}
+
+.song-title {
+  font-weight: bold;
+}
+
+.song-rank {
+  background: #e73a34;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.song-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* ESTILOS CORREGIDOS PARA AMBOS BOTONES */
+.btn-rank, .btn-listen {
+  border: none;
+  padding: 5px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.7rem;
+  transition: 0.2s;
+}
+
+.btn-rank {
+  background: #e73a34;
+  color: white;
+}
+
+.btn-listen {
+  background: #1f3a3f;
+  color: #e73a34;
+  border: 1px solid #e73a34;
+}
+
+.btn-rank:hover, .btn-listen:hover {
+  filter: brightness(1.1);
+  transform: scale(1.02);
+}
+
+.rank-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.rank-item {
+  background: #1a1a1a;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  border-left: 3px solid #e73a34;
+  text-align: left;
+}
+
+.completion-message {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: #e73a34;
+  text-align: center;
+}
+
+.top5-hidden {
+  display: none;
+  background: linear-gradient(145deg, #0a0a0a, #1a1200);
+  border: 2px solid #e73a34;
+  border-radius: 20px;
+  padding: 2rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.top5-hidden.show {
+  display: block;
+  animation: glow 0.5s ease;
+}
+
+@keyframes glow {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.top5-hidden ol {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 1rem auto;
+  display: inline-block;
+  text-align: left;
+  color: #e73a34;
+}
+
+.reset-btn {
+  background: #e73a34;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  color: white;
+}
+
+.reset-btn:hover {
+  background: #ff5555;
+}
+
+@media (max-width: 800px) {
+  .ranking-layout, .player-lore-container {
+    grid-template-columns: 1fr;
+  }
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+}

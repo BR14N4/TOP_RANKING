@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ranking Musical · Twenty One Pilots</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="logo-top.png" alt="Logo de Twenty One Pilots" onerror="this.style.display='none'"/>
+    </div>
+    <h1>Ranking Musical · TØP</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="lugares.html">Lugares</a></li>
+        <li><a href="personajes.html">Personajes</a></li>
+        <li><a href="conceptos.html">Conceptos/Eventos</a></li>
+        <li><a href="cronologia.html">Cronología</a></li>
+        <li><a href="orden.html">Orden de Visualización</a></li>
+        <li><a href="ranking.html">Ranking</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenido ranking-page">
+    <section class="ranking-header">
+      <h2>RANKEA SUS CANCIONES</h2>
+      <p>Escucha, lee la letra y asigna un puesto del 1 al 24. ¡Crea tu Top 5 definitivo!</p>
+    </section>
+
+    <!-- Reproductor de YouTube y Letras -->
+    <div class="player-lore-container">
+      <div class="player-box">
+        <h3>REPRODUCTOR</h3>
+        <iframe id="youtubePlayer" width="100%" height="300" src="https://www.youtube.com/embed/pXRviuL6vMY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="lyrics-box">
+        <h3>LETRA DE LA CANCIÓN</h3>
+        <div id="lyricsContent" class="lyrics-content">
+          Selecciona una canción para ver su letra...
+        </div>
+      </div>
+    </div>
+
+    <!-- Lista de canciones y ranking -->
+    <div class="ranking-layout">
+      <div class="songs-panel">
+        <h3>TODAS LAS CANCIONES</h3>
+        <div id="songsList" class="songs-list"></div>
+      </div>
+      <div class="rank-panel">
+        <h3>RANKING COMPLETO</h3>
+        <div id="fullRankDisplay" class="rank-grid"></div>
+        <div id="completionMessage" class="completion-message"></div>
+      </div>
+    </div>
+
+    <!-- TOP 5 oculto -->
+    <div id="top5Reveal" class="top5-hidden">
+      <h2>MI TOP 5 DEFINITIVO</h2>
+      <ol id="top5List"></ol>
+      <button id="resetRankingBtn" class="reset-btn">⟳ REINICIAR RANKING</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Proyecto de fans sin afiliación oficial con Twenty One Pilots.</p>
+    <p>© 2025 Lore TØP. Todos los derechos a sus respectivos autores.</p>
+    <p><a href="https://www.twentyonepilots.com/" target="_blank">Sitio oficial</a></p>
+  </footer>
+
+  <script src="ranking.js"></script>
+</body>
+</html>
